@@ -64,3 +64,10 @@ Denmark_Housing_Market_Analytics_Dashboard/
 2.) Geographic Analysis: Map visualization detailing valuation intensity across Danish postal codes and regions.
 
 3.) Property Metrics Comparison: Interactive slicers allowing filtering by Year Built, Property Type, Region, and Price Range.
+
+##Project Maintainer
+
+Maintained by Arshpreet 
+
+Github:
+https://github.com/arshpreet009
